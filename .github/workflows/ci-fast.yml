@@ -24,11 +24,11 @@ jobs:
     env:
       BITTI_REQUIRE_BROWSER: "1"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: bitti
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: andrey-usa/navigera
           ref: next
@@ -61,11 +61,11 @@ jobs:
     env:
       BITTI_REQUIRE_BROWSER: "1"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: bitti
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: andrey-usa/navigera
           ref: next
